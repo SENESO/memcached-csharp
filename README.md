@@ -1,5 +1,7 @@
 # Memcached Server in C#
 
+[![ci](https://github.com/SENESO/memcached-csharp/actions/workflows/ci.yml/badge.svg)](https://github.com/SENESO/memcached-csharp/actions/workflows/ci.yml)
+
 A complete, from-scratch implementation of a Memcached-compatible server in C# on .NET 8 — the full text protocol, a thread-safe expiring store with LRU eviction, and a pipelined connection layer built on `System.IO.Pipelines`.
 
 It speaks the real Memcached wire protocol, so any standard Memcached client (telnet included) can drive it.
